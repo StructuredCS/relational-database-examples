@@ -1,0 +1,12 @@
+# Only folders for videos that are out (or about to come out) go to GitHub.
+# Every other top-level folder is a draft for a later video and stays on this machine.
+# When a video is released, add a "!/<its-folder>/" line below.
+/*/
+!/.github/
+!/b-plus-tree-insertion-deletion/
+
+# Generated files
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
