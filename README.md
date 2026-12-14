@@ -8,7 +8,7 @@ then run the code. Every number and every psql screen in a video comes from thes
 
 | Video | The point in one line | Code |
 |---|---|---|
-| ▶ [B+ Tree Insertion and Deletion, Step by Step](https://youtu.be/VIDEO_ID) | Too full? Split. Too empty? Borrow or merge. A B+ tree grows and shrinks only at the root. | [`b-plus-tree-insertion-deletion/`](b-plus-tree-insertion-deletion) |
+| ▶ [B+ Tree Insertion and Deletion, Step by Step](https://youtu.be/rBdDNG6ExL4) | Too full? Split. Too empty? Borrow or merge. A B+ tree grows and shrinks only at the root. | [`b-plus-tree-insertion-deletion/`](b-plus-tree-insertion-deletion) |
 
 New videos are added here as they come out, one every Sunday.
 

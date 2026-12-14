@@ -1,8 +1,8 @@
 # B+ Tree Insertion and Deletion, Step by Step
 
-[![Watch: B+ Tree Insertion and Deletion, Step by Step](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)
+[![Watch: B+ Tree Insertion and Deletion, Step by Step](thumbnail.png)](https://youtu.be/rBdDNG6ExL4)
 
-▶ **[Watch the video on YouTube](https://youtu.be/VIDEO_ID)** (12 minutes)
+▶ **[Watch the video on YouTube](https://youtu.be/rBdDNG6ExL4)** (12 minutes)
 
 Most database indexes are B+ trees. A B+ tree stays balanced because it only changes shape in two ways:
 a node that gets too full **splits**, and a node that gets too empty **borrows** a key from a sibling or **merges** with one.
@@ -29,13 +29,13 @@ PostgreSQL index are the same idea. Each step links to its place in the video.
 
 | Step | In the video | File | Run |
 |---|---|---|---|
-| 1. What a B+ tree is for: a table, its index, three nodes to find one order | [0:00](https://youtu.be/VIDEO_ID?t=0) | — | — |
-| 2. Insertion, a tiny example: fill a leaf, split it, copy the key up | [m:ss](https://youtu.be/VIDEO_ID?t=SECONDS) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65` |
-| 3. Deletion, a tiny example: borrow, then merge and shrink | [m:ss](https://youtu.be/VIDEO_ID?t=SECONDS) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65 delete 20 35` |
-| 4. Full example, insertion: 11 orders, three leaf splits, an inner split (insert 75) | [m:ss](https://youtu.be/VIDEO_ID?t=SECONDS) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65 10 90 25 15 70 75` |
-| 5. Full example, deletion: borrow (35), merge (65), stale separator (20), merge cascade and a shorter tree (15) | [m:ss](https://youtu.be/VIDEO_ID?t=SECONDS) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65 10 90 25 15 70 75 delete 35 65 20 15` |
-| 6. Check your own answers with the script | [m:ss](https://youtu.be/VIDEO_ID?t=SECONDS) | `bplustree.py`, `test_bplustree.py` | `python3 -m unittest -v` |
-| 7. A real B+ tree: PostgreSQL 19's index on 100,000 orders, before and after a big DELETE | [m:ss](https://youtu.be/VIDEO_ID?t=SECONDS) | `postgres-index-pages.sql` | see below |
+| 1. What a B+ tree is for: a table, its index, three nodes to find one order | [0:00](https://youtu.be/rBdDNG6ExL4?t=0) | — | — |
+| 2. Insertion, a tiny example: fill a leaf, split it, copy the key up | [0:39](https://youtu.be/rBdDNG6ExL4?t=39) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65` |
+| 3. Deletion, a tiny example: borrow, then merge and shrink | [3:05](https://youtu.be/rBdDNG6ExL4?t=185) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65 delete 20 35` |
+| 4. Full example, insertion: 11 orders, three leaf splits, an inner split (insert 75) | [4:32](https://youtu.be/rBdDNG6ExL4?t=272) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65 10 90 25 15 70 75` |
+| 5. Full example, deletion: borrow (35), merge (65), stale separator (20), merge cascade and a shorter tree (15) | [7:03](https://youtu.be/rBdDNG6ExL4?t=423) | `bplustree.py` | `python3 bplustree.py --order 4 insert 20 50 80 35 65 10 90 25 15 70 75 delete 35 65 20 15` |
+| 6. Check your own answers with the script | [8:45](https://youtu.be/rBdDNG6ExL4?t=525) | `bplustree.py`, `test_bplustree.py` | `python3 -m unittest -v` |
+| 7. A real B+ tree: PostgreSQL 19's index on 100,000 orders, before and after a big DELETE | [9:03](https://youtu.be/rBdDNG6ExL4?t=543) | `postgres-index-pages.sql` | see below |
 
 ### Check your homework
 
